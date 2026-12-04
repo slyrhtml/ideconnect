@@ -1,0 +1,15 @@
+Generated with the built-in image_gen tool. The PNG is the original output;
+header.webp is the optimized README version. logo.svg is a reusable vector
+interpretation of the bracket-and-connection mark in the banner.
+
+Final generation prompt:
+
+Use case: logo-brand
+Asset type: final GitHub README header image, wide landscape banner approximately 3:1.
+Primary request: Create a polished custom brand banner for IDEConnect, a free self-hosted MCP server that shares local markdown project context between AI coding tools.
+Scene/backdrop: almost black deep navy (#080f19), very subtle fine technical grid, elegant low contrast cyan light behind the subject.
+Subject: a distinctive simple mint cyan symbol formed from two opposing angular code brackets joined by a diagonal link; the idea is code + connection. Large crisp white wordmark "IDEConnect" beside the mark. Under it in restrained smaller sans-serif text: "One project. Shared context."
+Composition/framing: brand mark and wordmark grouped in the left two-thirds, generous margins. Right third has a sophisticated abstract 3D arrangement of five thin translucent document panes connected by slender mint paths to a central luminous node. Clearly visual metaphor, no fake application screenshot. Keep whole composition legible at GitHub README width, premium developer-tool aesthetic, precise spacing.
+Style/medium: restrained editorial brand artwork, crisp typography, softly lit frosted glass dimensional accents. Flat clean brand symbol.
+Text (verbatim): "IDEConnect" and "One project. Shared context."
+Constraints: no other text, no third party logos, no watermark, no busy neon cyberpunk background, no browser frames. Strong horizontal layout.
