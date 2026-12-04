@@ -1,25 +1,32 @@
 {
   "name": "ideconnect",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "description": "Free, self-hosted MCP server for shared project context across AI IDEs",
   "type": "module",
   "bin": {
-    "ideconnect": "scripts/setup.js"
+    "ideconnect": "bin/ideconnect.js"
   },
   "files": [
+    "bin/",
     "server/",
     "scripts/",
     "adapters/",
     "examples/",
-    "README.md"
+    "README.md",
+    "CHANGELOG.md"
   ],
   "scripts": {
-    "install": "node scripts/setup.js",
-    "setup": "node scripts/setup.js",
-    "verify": "node scripts/verify.js",
-    "init": "node scripts/init.js",
-    "inject": "node adapters/file-inject/inject.js",
-    "start": "node scripts/start-server.js"
+    "start": "node server/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0"
   },
   "keywords": [
     "mcp",
@@ -36,7 +43,6 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/bluebillshtml/ideconnect.git"
+    "url": "git+https://github.com/bluebillshtml/ideconnect.git"
   }
 }
-

@@ -1,17 +1,8 @@
-# Exclude all source code
-server/
-scripts/
-adapters/
-examples/
-.ideconnect/
-.ideconnect-context.json
-
-# Keep only essential files
-!package.json
-!README.md
-!.gitignore
-
-# Node modules
 node_modules/
 *.log
+*.tgz
 .DS_Store
+
+# Local IDEConnect data created while trying the tool in this repo
+/.ideconnect/
+.ideconnect-context.json
