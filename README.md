@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/@slyrhtml/ideconnect"><img src="https://img.shields.io/npm/v/@slyrhtml/ideconnect?style=flat-square&amp;label=release&amp;labelColor=15232e&amp;color=64efdb" alt="Latest npm release"></a>
-  <a href="https://www.npmjs.com/package/@slyrhtml/ideconnect"><img src="https://img.shields.io/npm/dm/@slyrhtml/ideconnect?style=flat-square&amp;label=npm%20downloads%20%2F%20month&amp;labelColor=15232e&amp;color=64efdb" alt="Live npm downloads per month"></a>
-  <img src="https://img.shields.io/badge/Node.js-20%2B-15232e?style=flat-square&amp;logo=nodedotjs&amp;logoColor=64efdb" alt="Requires Node.js 20 or newer">
-  <img src="https://img.shields.io/badge/transport-MCP%20%C2%B7%20stdio-15232e?style=flat-square" alt="MCP over stdio">
-  <a href="#license"><img src="https://img.shields.io/badge/license-MIT-15232e?style=flat-square" alt="MIT license"></a>
+  <a href="https://www.npmjs.com/package/@slyrhtml/ideconnect"><img src="https://raw.githubusercontent.com/slyrhtml/ideconnect/main/media/badges/release.svg" alt="IDEConnect release"></a>
+  <a href="https://www.npmjs.com/package/@slyrhtml/ideconnect"><img src="https://raw.githubusercontent.com/slyrhtml/ideconnect/main/media/badges/downloads.svg" alt="npm downloads per month"></a>
+  <img src="https://raw.githubusercontent.com/slyrhtml/ideconnect/main/media/badges/node.svg" alt="Requires Node.js 20 or newer">
+  <img src="https://raw.githubusercontent.com/slyrhtml/ideconnect/main/media/badges/mcp.svg" alt="MCP over stdio">
+  <a href="#license"><img src="https://raw.githubusercontent.com/slyrhtml/ideconnect/main/media/badges/license.svg" alt="MIT license"></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <sub>The live counter shows npm downloads in the last month, not unique installations. New packages may show a pending statistics message until npm publishes download data.</sub>
+  <sub>The counter refreshes daily from npm's monthly download statistics; downloads are not unique installations. It shows “pending” until npm publishes data, and keeps the last known count during API outages.</sub>
 </p>
 
 ---

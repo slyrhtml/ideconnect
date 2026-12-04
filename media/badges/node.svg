@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="99" height="22" role="img" aria-label="Node.js: 20+" data-has-stats="false">
+  <title>Node.js: 20+</title>
+  <rect width="63" height="22" fill="#15232e"/>
+  <rect x="63" width="36" height="22" fill="#243746"/>
+  <g font-family="DejaVu Sans Mono,monospace" font-size="11" text-anchor="middle">
+    <text x="31.5" y="15" fill="#ffffff">Node.js</text>
+    <text x="81" y="15" fill="#ffffff">20+</text>
+  </g>
+</svg>
