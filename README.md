@@ -117,7 +117,7 @@ Start with `ideconnect verify` in your project folder.
 ## Development
 
 ```bash
-git clone https://github.com/bluebillshtml/ideconnect.git
+git clone https://github.com/slyrhtml/ideconnect.git
 cd ideconnect
 npm install
 npm test
