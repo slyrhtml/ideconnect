@@ -1,5 +1,5 @@
 {
-  "name": "ideconnect",
+  "name": "@slyrhtml/ideconnect",
   "version": "1.1.0",
   "description": "Free, self-hosted MCP server for shared project context across AI IDEs",
   "type": "module",
@@ -18,6 +18,9 @@
   "scripts": {
     "start": "node server/index.js",
     "test": "node --test"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "engines": {
     "node": ">=20"

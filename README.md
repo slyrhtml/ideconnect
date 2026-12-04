@@ -11,8 +11,10 @@ IDEConnect shares **project context** (scope, architecture, constraints, decisio
 Requires Node.js 20 or newer.
 
 ```bash
-npm install -g ideconnect
+npm install -g @slyrhtml/ideconnect
 ```
+
+**Coming from the `ideconnect` package?** Both install the same command, so remove the old one first. See [Upgrading](CHANGELOG.md#upgrading-from-the-ideconnect-package-10x) before you do: uninstalling can delete context files.
 
 Then, in your project folder:
 
@@ -89,7 +91,7 @@ For any MCP client, add:
 }
 ```
 
-`npm root -g` prints the folder that contains `ideconnect`. Drop `--project` if your client reports its workspace.
+The package is installed in `@slyrhtml/ideconnect` under the folder that `npm root -g` prints. Drop `--project` if your client reports its workspace.
 
 Config file locations:
 

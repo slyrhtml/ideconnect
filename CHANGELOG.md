@@ -2,9 +2,17 @@
 
 ## 1.1.0
 
-### Upgrading from 1.0.x
+### Upgrading from the `ideconnect` package (1.0.x)
 
-Run `ideconnect setup` once in your project. 1.0.x created the context files inside its own install folder instead of your project, so check there if you edited them: `<npm root -g>/ideconnect/.ideconnect/`. Copy them out **before** upgrading.
+The package is now `@slyrhtml/ideconnect`. The command is still `ideconnect`.
+
+```bash
+npm uninstall -g ideconnect            # copy your files out first, see below
+npm install -g @slyrhtml/ideconnect
+ideconnect setup                       # in your project
+```
+
+1.0.x created the context files inside its own install folder instead of your project, so check there if you edited them: `<npm root -g>/ideconnect/.ideconnect/`. Copy them out **before** uninstalling.
 
 If a 1.0.x install replaced your MCP config, 1.0.x made no backup, so other servers have to be added again by hand.
 
@@ -18,6 +26,7 @@ If a 1.0.x install replaced your MCP config, 1.0.x made no backup, so other serv
 
 ### Changed
 
+- Published as `@slyrhtml/ideconnect` instead of `ideconnect`.
 - Requires Node.js 20 or newer.
 - Moved from `@modelcontextprotocol/sdk` 0.5 to `@modelcontextprotocol/server` 2.
 - `ideconnect` with no command shows help.
